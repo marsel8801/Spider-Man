@@ -1,0 +1,28 @@
+#hug{
+    padding: 30px 0;
+}
+.hug{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: #4545458b;
+    width: 0 auto;
+    height: 250px;
+    border-radius: 20px;
+}
+.hug-bn{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    h1{
+        font-size: 7rem;
+        font-family: var(--font-bebas);
+        color: #cc2233;
+    }
+    h2{
+        font-size: 2.4rem;
+        font-family: var(--font-bebas);
+        color: #848484;
+        letter-spacing: 3px;
+    }
+}

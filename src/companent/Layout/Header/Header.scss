@@ -1,0 +1,106 @@
+#header {
+  padding: 30px 0;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  img {
+    width: auto;
+    height: 70px;
+  }
+}
+.header-st {
+  display: flex;
+  align-items: center;
+  font-size: 3rem;
+  h1 {
+    font-family: var(--font-bebas);
+    color: #000000;
+    span {
+    color: #cc2233;
+
+      
+    }
+  }
+}
+.header-text {
+  main {
+    ol {
+      display: flex;
+      letter-spacing: 3px;
+      align-items: center;
+      gap: 40px;
+      font-size: 1.7rem;
+      color: rgb(0, 0, 0);
+      font-family: var(--font-bebas);
+    }
+    li a {
+  position: relative;
+  transition: color 0.2s;
+
+  &:hover {
+    color: #ff0000;
+    text-shadow:
+      2px 0 0 rgba(0, 191, 255, 0.5),
+      -2px 0 0 rgba(201, 247, 0, 0.5);
+    animation: glitch 0.3s infinite;
+  }
+}
+
+@keyframes glitch {
+  0%   { text-shadow:  2px 0 0 rgba(0,200,255,0.5), -2px 0 0 rgba(255,0,100,0.5); }
+  25%  { text-shadow: -2px 0 0 rgba(0,200,255,0.5),  2px 0 0 rgba(255,0,100,0.5); }
+  50%  { text-shadow:  2px 2px 0 rgba(0,200,255,0.5), -2px -2px 0 rgba(255,0,100,0.5); }
+  75%  { text-shadow: -2px 0 0 rgba(0,200,255,0.5),  2px 0 0 rgba(255,0,100,0.5); }
+  100% { text-shadow:  2px 0 0 rgba(0,200,255,0.5), -2px 0 0 rgba(255,0,100,0.5); }
+}
+  }
+}
+.head-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  button {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+    width: 140px;
+    height: 40px;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.526);
+    color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.134);
+    
+    /* Базовые настройки для плавной анимации */
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0px;
+    transition: 
+      background 0.4s ease, 
+      border-color 0.4s ease, 
+      box-shadow 0.4s ease, 
+      letter-spacing 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+      transform 0.1s ease;
+
+    /* Эффект при наведении (Hover) */
+    &:hover {
+      background: #9b1c1c; /* Мрачно-красный под стиль Shadow-Man */
+      border-color: #ff3333; /* Яркая неоновая граница */
+      color: #ffffff;
+      letter-spacing: 1px; /* Текст кинематографично растягивается */
+      
+      /* Бомбовая, глубокая неоновая тень */
+      box-shadow: 
+        0 0 15px rgba(214, 40, 40, 0.6), 
+        0 0 30px rgba(214, 40, 40, 0.3);
+    }
+
+    /* Эффект при клике (Active) */
+    &:active {
+      transform: scale(0.96); /* Кнопка физически прожимается */
+      box-shadow: 0 0 10px rgba(214, 40, 40, 0.8);
+    }
+  }
+}

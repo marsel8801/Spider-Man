@@ -1,0 +1,16 @@
+.img-hed {
+    background-image: url('./hed.jpg');
+// 1. Фон покрывает весь экран (самый частый случай)
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed; // фон не скроллится вместе со страницей
+
+// 2. Фон виден целиком, с полями (letterbox)
+background-size: contain;
+background-repeat: no-repeat;
+
+// 3. Ваш вариант — тянется по ширине
+background-size: 100% auto;
+background-repeat: repeat-y; // если нужно повторение вниз
+}

@@ -1,0 +1,130 @@
+#hero {
+  padding: 50px 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .hero-text {
+    h5{
+        color: #000000;
+        font-size: 2rem;
+letter-spacing: 5px;
+   font-family: var(--font-bebas)
+        }
+    h1 {
+      font-size: 9rem;
+      line-height: 1.2;
+      font-family: Roboto;
+        color: #cc2233;
+      font-weight: 500;
+      margin-bottom: 30px;
+      span {
+        color: #000000;
+      }
+    }
+    p {
+      font-family: Roboto;
+      font-size: 1.6rem;
+      color: rgb(72, 72, 72);
+      font-family: var(--font-bebas);
+    }
+  }
+  .hero-bn {
+    padding: 40px 0;
+    cursor: pointer;
+    display: flex;
+    align-content: center;
+    gap: 20px;
+    button {
+      display: flex;
+      align-items: center;
+      padding: 20px;
+      gap: 15px;
+      width: 200px;
+      height: 50px;
+      background: #8f111d;
+      color: white;
+      border-radius: 22px;
+      font-family: Roboto;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      /* Базовые настройки для плавной анимации */
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0px;
+    transition: 
+      background 0.4s ease, 
+      border-color 0.4s ease, 
+      box-shadow 0.4s ease, 
+      letter-spacing 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+      transform 0.1s ease;
+
+    /* Эффект при наведении (Hover) */
+    &:hover {
+      background: #000000; /* Мрачно-красный под стиль Shadow-Man */
+      border-color: #ff3333; /* Яркая неоновая граница */
+      color: #ffffff;
+      letter-spacing: 1px; /* Текст кинематографично растягивается */
+      
+      /* Бомбовая, глубокая неоновая тень */
+      box-shadow: 
+        0 0 15px rgba(255, 255, 255, 0.6), 
+        0 0 30px rgba(214, 40, 40, 0.3);
+    }
+
+    /* Эффект при клике (Active) */
+    &:active {
+      transform: scale(0.96); /* Кнопка физически прожимается */
+      box-shadow: 0 0 10px rgba(214, 40, 40, 0.8);
+    }
+    }
+    h3 {
+      background: rgb(0, 0, 0);
+      border: 0.3px solid rgba(255, 255, 255, 0.504);
+      width: 200px;
+      padding: 20px ;
+      border-radius: 20px;
+      color: #ffffff;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-bebas);
+      letter-spacing: 3px;
+      font-size: 13px;
+      /* Базовые настройки для плавной анимации */
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0px;
+    transition: 
+      background 0.4s ease, 
+      border-color 0.4s ease, 
+      box-shadow 0.4s ease, 
+      letter-spacing 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+      transform 0.1s ease;
+
+    /* Эффект при наведении (Hover) */
+    &:hover {
+      background: #ffffff; /* Мрачно-красный под стиль Shadow-Man */
+      border-color: #ff3333; /* Яркая неоновая граница */
+      color: #000000;
+      letter-spacing: 1px; /* Текст кинематографично растягивается */
+      
+      /* Бомбовая, глубокая неоновая тень */
+      box-shadow: 
+        0 0 15px rgba(214, 40, 40, 0.6), 
+        0 0 30px rgba(214, 40, 40, 0.3);
+    }
+
+    /* Эффект при клике (Active) */
+    &:active {
+      transform: scale(0.96); /* Кнопка физически прожимается */
+      box-shadow: 0 0 10px rgba(214, 40, 40, 0.8);
+    }
+    }
+  }
+}
